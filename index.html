@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOEIC英単語アラーム</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #4CAF82;
+      --primary-dark: #2E7D55;
+      --bg: #F5F7F5;
+      --surface: #FFFFFF;
+      --text: #1A2E1A;
+      --text-sub: #6B7B6B;
+      --accent: #E8F5EE;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid #E0EBE4;
+      padding: 0 24px;
+    }
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+    nav a {
+      margin-left: 24px;
+      font-size: 14px;
+      color: var(--text-sub);
+      text-decoration: none;
+    }
+    nav a:hover { color: var(--primary-dark); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: white;
+      text-align: center;
+      padding: 80px 24px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 6vw, 48px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      max-width: 480px;
+      margin: 0 auto 40px;
+    }
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .badge-row a img {
+      height: 48px;
+    }
+
+    .features {
+      max-width: 900px;
+      margin: 64px auto;
+      padding: 0 24px;
+    }
+    .features h2 {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: var(--primary-dark);
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 28px 24px;
+      border: 1px solid #E0EBE4;
+    }
+    .feature-icon {
+      font-size: 36px;
+      margin-bottom: 14px;
+    }
+    .feature-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+    .feature-card p {
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    .levels {
+      background: var(--accent);
+      padding: 64px 24px;
+    }
+    .levels-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .levels h2 {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: var(--primary-dark);
+    }
+    .level-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px;
+    }
+    .level-item {
+      background: white;
+      border-radius: 12px;
+      padding: 20px 16px;
+      text-align: center;
+      border-left: 4px solid var(--c);
+    }
+    .level-item .score {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--c);
+    }
+    .level-item .range {
+      font-size: 12px;
+      color: var(--text-sub);
+      margin-top: 4px;
+    }
+
+    footer {
+      background: var(--text);
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 40px 24px;
+      font-size: 13px;
+    }
+    footer a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      margin: 0 12px;
+    }
+    footer a:hover { color: white; }
+    .footer-links { margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="/">TOEIC英単語アラーム</a>
+    <nav>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>アラームで英単語を<br>自然に身につける</h1>
+  <p>毎朝のアラームがTOEICスコアアップのチャンスに。起きた瞬間から英語学習が始まります。</p>
+  <div class="badge-row">
+    <a href="#" aria-label="App Store">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+    </a>
+    <a href="#" aria-label="Google Play">
+      <img src="https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png" alt="Google Play で手に入れよう" style="height:48px;">
+    </a>
+  </div>
+</section>
+
+<section class="features">
+  <h2>アプリの特長</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon">⏰</div>
+      <h3>アラームで学習</h3>
+      <p>朝のアラームと連動して英単語クイズが出題されます。アラームを止めるには問題に正解するだけ。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📖</div>
+      <h3>読み・書き問題</h3>
+      <p>英単語の意味を選ぶ「読み問題」と、例文の空欄に入る単語を選ぶ「書き問題」の2種類で総合的に学習。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📈</div>
+      <h3>レベル別学習</h3>
+      <p>TOEIC300点から800点以上まで6段階のレベル別に分類。自分のレベルに合わせて効率よく学習できます。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔁</div>
+      <h3>苦手単語を集中復習</h3>
+      <p>間違えた単語を自動で記録。苦手な単語だけを集中して復習できるモードで確実に覚えられます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="levels">
+  <div class="levels-inner">
+    <h2>6段階のTOEICレベル</h2>
+    <div class="level-list">
+      <div class="level-item" style="--c:#4CAF50;">
+        <div class="score">TOEIC 300</div>
+        <div class="range">300〜400点</div>
+      </div>
+      <div class="level-item" style="--c:#2196F3;">
+        <div class="score">TOEIC 400</div>
+        <div class="range">400〜500点</div>
+      </div>
+      <div class="level-item" style="--c:#9C27B0;">
+        <div class="score">TOEIC 500</div>
+        <div class="range">500〜600点</div>
+      </div>
+      <div class="level-item" style="--c:#FF9800;">
+        <div class="score">TOEIC 600</div>
+        <div class="range">600〜700点</div>
+      </div>
+      <div class="level-item" style="--c:#F44336;">
+        <div class="score">TOEIC 700</div>
+        <div class="range">700〜800点</div>
+      </div>
+      <div class="level-item" style="--c:#795548;">
+        <div class="score">TOEIC 800+</div>
+        <div class="range">800点以上</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-links">
+    <a href="terms.html">利用規約</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </div>
+  <p>&copy; 2026 TOEIC英単語アラーム. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
